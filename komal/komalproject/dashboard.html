@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Patient Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Healthcare Dashboard</h1>
+</header>
+
+<div class="dashboard">
+
+<div class="form-panel">
+
+<h2>Add Patient</h2>
+
+<form id="patientForm">
+
+<input type="number" id="age" placeholder="Age" required>
+<input type="number" id="weight" placeholder="Weight (kg)" required>
+<input type="number" id="height" placeholder="Height (cm)" required>
+<input type="number" id="bp" placeholder="Blood Pressure" required>
+<input type="number" id="glucose" placeholder="Glucose Level" required>
+
+<button>Add Patient</button>
+
+</form>
+
+</div>
+
+<div class="table-panel">
+
+<h2>Patient Records</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Age</th>
+<th>BMI</th>
+<th>Age Group</th>
+<th>Risk Level</th>
+</tr>
+</thead>
+
+<tbody id="patientTable"></tbody>
+
+</table>
+
+</div>
+
+<div class="chart-panel">
+
+<h2>Risk Analytics</h2>
+
+<canvas id="riskChart"></canvas>
+
+</div>
+
+</div>
+
+<script src="patients.js"></script>
+<script src="charts.js"></script>
+
+</body>
+</html>
